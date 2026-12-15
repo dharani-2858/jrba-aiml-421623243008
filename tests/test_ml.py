@@ -193,3 +193,7 @@ def test_encode_labels_unknown_answer_raises_keyerror():
     with pytest.raises(KeyError):
         ml_utils.encode_labels(["maybe"])
 
+Add test for encode_labels
+
+
+
