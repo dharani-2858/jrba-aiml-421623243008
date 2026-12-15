@@ -7,6 +7,7 @@ import tickets
 import train
 
 
+
 @pytest.fixture(scope="module")
 def customers():
     return prep.clean_customers(prep.load_raw("data/customers.csv"))
