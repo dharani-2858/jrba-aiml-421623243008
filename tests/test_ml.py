@@ -19,3 +19,5 @@ pip install -r requirements.txt
 | `python tickets.py "<ticket text>"` | Sorts one support ticket, or says `needs_human` when unsure |
 
 Run the tests with `python -m pytest`.
+def test_encode_labels_ignores_case_and_spaces():
+    assert ml_utils.encode_labels(["Yes", " no ", "YES", "No"]) == [1, 0, 1, 0]
